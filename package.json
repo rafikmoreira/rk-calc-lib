@@ -1,0 +1,29 @@
+{
+  "name": "rk-calc-lib",
+  "version": "1.0.0",
+  "description": "This is my first lib for learning about libraries",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rafikmoreira/rk-calc-lib.git"
+  },
+  "scripts": {
+    "test": "vitest",
+    "build": "tsup"
+  },
+  "keywords": [
+    "calc",
+    "library",
+    "math"
+  ],
+  "author": "Rafik Dias",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
